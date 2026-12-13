@@ -46,13 +46,13 @@ If your weights are stored elsewhere, export the corresponding environment varia
 ## Deploy
 
 ```bash
-python serve.py ours --port 7870
+python serve.py ours --port 7878
 ```
 
-Open `http://127.0.0.1:7870/` on the server. For a remote server, forward port `7870` using VS Code Remote SSH or run this command on your local machine and keep the connection open.
+Open `http://127.0.0.1:7878/` on the server. For a remote server, forward port `7878` using VS Code Remote SSH or run this command on your local machine and keep the connection open.
 
 ```bash
-ssh -N -L 17870:127.0.0.1:7870 YOUR_USER@YOUR_SERVER
+ssh -N -L 17870:127.0.0.1:7878 YOUR_USER@YOUR_SERVER
 ```
 
 ## Repository contents
