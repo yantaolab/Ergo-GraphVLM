@@ -55,10 +55,6 @@ Open `http://127.0.0.1:7870/` on the server. For a remote server, forward port `
 ssh -N -L 17870:127.0.0.1:7870 YOUR_USER@YOUR_SERVER
 ```
 
-With this tunnel, open `http://127.0.0.1:17870/` on your local machine. The app creates `ours/` for uploads and local assessment JSON files.
-<img width="2150" height="1858" alt="屏幕截图 2026-12-13 151211" src="https://github.com/user-attachments/assets/bcaa0fdf-599b-4520-a64a-5ea28a8c6e57" />
-
-
 ## Repository contents
 
 - `app/` contains the dashboard, scoring, inference, prompt, and entropy code.
