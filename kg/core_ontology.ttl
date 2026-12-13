@@ -1,0 +1,49 @@
+@prefix core: <http://example.org/ergokg#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+core:Standard a rdfs:Class .
+core:BodyPart a rdfs:Class .
+core:ScoringRule a rdfs:Class .
+core:FinalScore a rdfs:Class .
+core:InterventionRule a rdfs:Class .
+
+core:REBA a core:Standard ; rdfs:label "REBA" .
+core:RULA a core:Standard ; rdfs:label "RULA" .
+core:GB a core:Standard ; rdfs:label "GB/T 14774-2023" .
+core:NIOSH a core:Standard ; rdfs:label "NIOSH Lifting Equation" .
+core:ConstructionSafety a core:Standard ; rdfs:label "Construction safety intervention knowledge" .
+
+core:Neck a core:BodyPart ; rdfs:label "Neck" .
+core:Trunk a core:BodyPart ; rdfs:label "Trunk" .
+core:Leg a core:BodyPart ; rdfs:label "Leg" .
+core:UpperArm a core:BodyPart ; rdfs:label "Upper arm" .
+core:LowerArm a core:BodyPart ; rdfs:label "Lower arm" .
+core:Wrist a core:BodyPart ; rdfs:label "Wrist" .
+
+core:hasStandard a rdf:Property .
+core:appliesTo a rdf:Property .
+core:minAngle a rdf:Property .
+core:maxAngle a rdf:Property .
+core:outputScore a rdf:Property .
+core:finalScoreValue a rdf:Property .
+core:riskLevel a rdf:Property .
+core:actionLevel a rdf:Property .
+core:recommendationText a rdf:Property .
+core:ruleId a rdf:Property .
+core:title a rdf:Property .
+core:targetStandard a rdf:Property .
+core:riskFactor a rdf:Property .
+core:constructionTask a rdf:Property .
+core:controlHierarchy a rdf:Property .
+core:triggerMetric a rdf:Property .
+core:operator a rdf:Property .
+core:threshold a rdf:Property .
+core:imageEvidenceTag a rdf:Property .
+core:evidenceToCheck a rdf:Property .
+core:recommendedControl a rdf:Property .
+core:doNotAssume a rdf:Property .
+core:sourceBasis a rdf:Property .
+core:sourceUrl a rdf:Property .
+core:priority a rdf:Property .

@@ -1,0 +1,41 @@
+@prefix core: <http://example.org/ergokg#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+core:GB_Trunk_0_20 a core:ScoringRule ;
+    core:hasStandard core:GB ;
+    core:appliesTo core:Trunk ;
+    core:minAngle "0"^^xsd:float ;
+    core:maxAngle "20"^^xsd:float ;
+    core:outputScore 1 .
+
+core:GB_Trunk_20_60 a core:ScoringRule ;
+    core:hasStandard core:GB ;
+    core:appliesTo core:Trunk ;
+    core:minAngle "20.0001"^^xsd:float ;
+    core:maxAngle "60"^^xsd:float ;
+    core:outputScore 2 .
+
+core:GB_Trunk_60_180 a core:ScoringRule ;
+    core:hasStandard core:GB ;
+    core:appliesTo core:Trunk ;
+    core:minAngle "60.0001"^^xsd:float ;
+    core:maxAngle "180"^^xsd:float ;
+    core:outputScore 3 .
+
+core:GB_Final_01 a core:FinalScore ;
+    core:hasStandard core:GB ;
+    core:finalScoreValue 1 ;
+    core:riskLevel "Low postural load" ;
+    core:recommendationText "Maintain current posture management and continue monitoring." .
+
+core:GB_Final_02 a core:FinalScore ;
+    core:hasStandard core:GB ;
+    core:finalScoreValue 2 ;
+    core:riskLevel "Medium postural load" ;
+    core:recommendationText "Reduce forward trunk bending by adjusting working height or material position." .
+
+core:GB_Final_03 a core:FinalScore ;
+    core:hasStandard core:GB ;
+    core:finalScoreValue 3 ;
+    core:riskLevel "High postural load" ;
+    core:recommendationText "Redesign the task to avoid deep trunk flexion or prolonged awkward posture." .

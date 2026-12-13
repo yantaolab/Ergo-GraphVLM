@@ -1,0 +1,107 @@
+@prefix core: <http://example.org/ergokg#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+core:REBA_Final_01 a core:FinalScore ;
+    core:hasStandard core:REBA ;
+    core:finalScoreValue 1 ;
+    core:riskLevel "Negligible risk" ;
+    core:actionLevel "Action level 0" ;
+    core:recommendationText "No ergonomic intervention is normally required; keep monitoring posture and task changes." .
+
+core:REBA_Final_02 a core:FinalScore ;
+    core:hasStandard core:REBA ;
+    core:finalScoreValue 2 ;
+    core:riskLevel "Low risk" ;
+    core:actionLevel "Action level 1" ;
+    core:recommendationText "Changes may be needed; review posture, load handling, and task frequency." .
+
+core:REBA_Final_03 a core:FinalScore ;
+    core:hasStandard core:REBA ;
+    core:finalScoreValue 3 ;
+    core:riskLevel "Low risk" ;
+    core:actionLevel "Action level 1" ;
+    core:recommendationText "Changes may be needed; review posture, load handling, and task frequency." .
+
+core:REBA_Final_04 a core:FinalScore ;
+    core:hasStandard core:REBA ;
+    core:finalScoreValue 4 ;
+    core:riskLevel "Medium risk" ;
+    core:actionLevel "Action level 2" ;
+    core:recommendationText "Further investigation and ergonomic changes are needed." .
+
+core:REBA_Final_05 a core:FinalScore ;
+    core:hasStandard core:REBA ;
+    core:finalScoreValue 5 ;
+    core:riskLevel "Medium risk" ;
+    core:actionLevel "Action level 2" ;
+    core:recommendationText "Further investigation and ergonomic changes are needed." .
+
+core:REBA_Final_06 a core:FinalScore ;
+    core:hasStandard core:REBA ;
+    core:finalScoreValue 6 ;
+    core:riskLevel "Medium risk" ;
+    core:actionLevel "Action level 2" ;
+    core:recommendationText "Further investigation and ergonomic changes are needed." .
+
+core:REBA_Final_07 a core:FinalScore ;
+    core:hasStandard core:REBA ;
+    core:finalScoreValue 7 ;
+    core:riskLevel "Medium risk" ;
+    core:actionLevel "Action level 2" ;
+    core:recommendationText "Further investigation and ergonomic changes are needed." .
+
+core:REBA_Final_08 a core:FinalScore ;
+    core:hasStandard core:REBA ;
+    core:finalScoreValue 8 ;
+    core:riskLevel "High risk" ;
+    core:actionLevel "Action level 3" ;
+    core:recommendationText "Investigate and implement changes soon, prioritizing engineering controls." .
+
+core:REBA_Final_09 a core:FinalScore ;
+    core:hasStandard core:REBA ;
+    core:finalScoreValue 9 ;
+    core:riskLevel "High risk" ;
+    core:actionLevel "Action level 3" ;
+    core:recommendationText "Investigate and implement changes soon, prioritizing engineering controls." .
+
+core:REBA_Final_10 a core:FinalScore ;
+    core:hasStandard core:REBA ;
+    core:finalScoreValue 10 ;
+    core:riskLevel "High risk" ;
+    core:actionLevel "Action level 3" ;
+    core:recommendationText "Investigate and implement changes soon, prioritizing engineering controls." .
+
+core:REBA_Final_11 a core:FinalScore ;
+    core:hasStandard core:REBA ;
+    core:finalScoreValue 11 ;
+    core:riskLevel "Very high risk" ;
+    core:actionLevel "Action level 4" ;
+    core:recommendationText "Implement ergonomic changes immediately and consider stopping or redesigning the task." .
+
+core:REBA_Final_12 a core:FinalScore ;
+    core:hasStandard core:REBA ;
+    core:finalScoreValue 12 ;
+    core:riskLevel "Very high risk" ;
+    core:actionLevel "Action level 4" ;
+    core:recommendationText "Implement ergonomic changes immediately and consider stopping or redesigning the task." .
+
+core:REBA_Final_13 a core:FinalScore ;
+    core:hasStandard core:REBA ;
+    core:finalScoreValue 13 ;
+    core:riskLevel "Very high risk" ;
+    core:actionLevel "Action level 4" ;
+    core:recommendationText "Implement ergonomic changes immediately and consider stopping or redesigning the task." .
+
+core:REBA_Final_14 a core:FinalScore ;
+    core:hasStandard core:REBA ;
+    core:finalScoreValue 14 ;
+    core:riskLevel "Very high risk" ;
+    core:actionLevel "Action level 4" ;
+    core:recommendationText "Implement ergonomic changes immediately and consider stopping or redesigning the task." .
+
+core:REBA_Final_15 a core:FinalScore ;
+    core:hasStandard core:REBA ;
+    core:finalScoreValue 15 ;
+    core:riskLevel "Very high risk" ;
+    core:actionLevel "Action level 4" ;
+    core:recommendationText "Implement ergonomic changes immediately and consider stopping or redesigning the task." .

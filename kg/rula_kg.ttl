@@ -1,0 +1,163 @@
+@prefix core: <http://example.org/ergokg#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+core:RULA_UpperArm_0_20 a core:ScoringRule ;
+    core:hasStandard core:RULA ;
+    core:appliesTo core:UpperArm ;
+    core:minAngle "0"^^xsd:float ;
+    core:maxAngle "20"^^xsd:float ;
+    core:outputScore 1 .
+
+core:RULA_UpperArm_20_45 a core:ScoringRule ;
+    core:hasStandard core:RULA ;
+    core:appliesTo core:UpperArm ;
+    core:minAngle "20.0001"^^xsd:float ;
+    core:maxAngle "45"^^xsd:float ;
+    core:outputScore 2 .
+
+core:RULA_UpperArm_45_90 a core:ScoringRule ;
+    core:hasStandard core:RULA ;
+    core:appliesTo core:UpperArm ;
+    core:minAngle "45.0001"^^xsd:float ;
+    core:maxAngle "90"^^xsd:float ;
+    core:outputScore 3 .
+
+core:RULA_UpperArm_90_180 a core:ScoringRule ;
+    core:hasStandard core:RULA ;
+    core:appliesTo core:UpperArm ;
+    core:minAngle "90.0001"^^xsd:float ;
+    core:maxAngle "180"^^xsd:float ;
+    core:outputScore 4 .
+
+core:RULA_LowerArm_0_60 a core:ScoringRule ;
+    core:hasStandard core:RULA ;
+    core:appliesTo core:LowerArm ;
+    core:minAngle "0"^^xsd:float ;
+    core:maxAngle "59.9999"^^xsd:float ;
+    core:outputScore 2 .
+
+core:RULA_LowerArm_60_100 a core:ScoringRule ;
+    core:hasStandard core:RULA ;
+    core:appliesTo core:LowerArm ;
+    core:minAngle "60"^^xsd:float ;
+    core:maxAngle "100"^^xsd:float ;
+    core:outputScore 1 .
+
+core:RULA_LowerArm_100_180 a core:ScoringRule ;
+    core:hasStandard core:RULA ;
+    core:appliesTo core:LowerArm ;
+    core:minAngle "100.0001"^^xsd:float ;
+    core:maxAngle "180"^^xsd:float ;
+    core:outputScore 2 .
+
+core:RULA_Wrist_0_15 a core:ScoringRule ;
+    core:hasStandard core:RULA ;
+    core:appliesTo core:Wrist ;
+    core:minAngle "0"^^xsd:float ;
+    core:maxAngle "15"^^xsd:float ;
+    core:outputScore 1 .
+
+core:RULA_Wrist_15_180 a core:ScoringRule ;
+    core:hasStandard core:RULA ;
+    core:appliesTo core:Wrist ;
+    core:minAngle "15.0001"^^xsd:float ;
+    core:maxAngle "180"^^xsd:float ;
+    core:outputScore 2 .
+
+core:RULA_Neck_0_10 a core:ScoringRule ;
+    core:hasStandard core:RULA ;
+    core:appliesTo core:Neck ;
+    core:minAngle "0"^^xsd:float ;
+    core:maxAngle "10"^^xsd:float ;
+    core:outputScore 1 .
+
+core:RULA_Neck_10_20 a core:ScoringRule ;
+    core:hasStandard core:RULA ;
+    core:appliesTo core:Neck ;
+    core:minAngle "10.0001"^^xsd:float ;
+    core:maxAngle "20"^^xsd:float ;
+    core:outputScore 2 .
+
+core:RULA_Neck_20_180 a core:ScoringRule ;
+    core:hasStandard core:RULA ;
+    core:appliesTo core:Neck ;
+    core:minAngle "20.0001"^^xsd:float ;
+    core:maxAngle "180"^^xsd:float ;
+    core:outputScore 3 .
+
+core:RULA_Trunk_0_5 a core:ScoringRule ;
+    core:hasStandard core:RULA ;
+    core:appliesTo core:Trunk ;
+    core:minAngle "0"^^xsd:float ;
+    core:maxAngle "5"^^xsd:float ;
+    core:outputScore 1 .
+
+core:RULA_Trunk_5_20 a core:ScoringRule ;
+    core:hasStandard core:RULA ;
+    core:appliesTo core:Trunk ;
+    core:minAngle "5.0001"^^xsd:float ;
+    core:maxAngle "20"^^xsd:float ;
+    core:outputScore 2 .
+
+core:RULA_Trunk_20_60 a core:ScoringRule ;
+    core:hasStandard core:RULA ;
+    core:appliesTo core:Trunk ;
+    core:minAngle "20.0001"^^xsd:float ;
+    core:maxAngle "60"^^xsd:float ;
+    core:outputScore 3 .
+
+core:RULA_Trunk_60_180 a core:ScoringRule ;
+    core:hasStandard core:RULA ;
+    core:appliesTo core:Trunk ;
+    core:minAngle "60.0001"^^xsd:float ;
+    core:maxAngle "180"^^xsd:float ;
+    core:outputScore 4 .
+
+core:RULA_Final_01 a core:FinalScore ;
+    core:hasStandard core:RULA ;
+    core:finalScoreValue 1 ;
+    core:riskLevel "Acceptable risk" ;
+    core:actionLevel "Action level 1" ;
+    core:recommendationText "Posture is acceptable if not maintained or repeated for long periods." .
+
+core:RULA_Final_02 a core:FinalScore ;
+    core:hasStandard core:RULA ;
+    core:finalScoreValue 2 ;
+    core:riskLevel "Acceptable risk" ;
+    core:actionLevel "Action level 1" ;
+    core:recommendationText "Posture is acceptable if not maintained or repeated for long periods." .
+
+core:RULA_Final_03 a core:FinalScore ;
+    core:hasStandard core:RULA ;
+    core:finalScoreValue 3 ;
+    core:riskLevel "Low to medium risk" ;
+    core:actionLevel "Action level 2" ;
+    core:recommendationText "Further investigation is needed; changes may be required." .
+
+core:RULA_Final_04 a core:FinalScore ;
+    core:hasStandard core:RULA ;
+    core:finalScoreValue 4 ;
+    core:riskLevel "Low to medium risk" ;
+    core:actionLevel "Action level 2" ;
+    core:recommendationText "Further investigation is needed; changes may be required." .
+
+core:RULA_Final_05 a core:FinalScore ;
+    core:hasStandard core:RULA ;
+    core:finalScoreValue 5 ;
+    core:riskLevel "Medium to high risk" ;
+    core:actionLevel "Action level 3" ;
+    core:recommendationText "Investigation and changes are required soon." .
+
+core:RULA_Final_06 a core:FinalScore ;
+    core:hasStandard core:RULA ;
+    core:finalScoreValue 6 ;
+    core:riskLevel "Medium to high risk" ;
+    core:actionLevel "Action level 3" ;
+    core:recommendationText "Investigation and changes are required soon." .
+
+core:RULA_Final_07 a core:FinalScore ;
+    core:hasStandard core:RULA ;
+    core:finalScoreValue 7 ;
+    core:riskLevel "Very high risk" ;
+    core:actionLevel "Action level 4" ;
+    core:recommendationText "Investigation and changes are required immediately." .

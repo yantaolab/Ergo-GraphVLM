@@ -1,0 +1,20 @@
+@prefix core: <http://example.org/ergokg#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+core:NIOSH_Final_00 a core:FinalScore ;
+    core:hasStandard core:NIOSH ;
+    core:finalScoreValue 0 ;
+    core:riskLevel "Acceptable or low lifting risk" ;
+    core:recommendationText "LI <= 1.0. Maintain good lifting practice and monitor changes in load, reach, frequency, and asymmetry." .
+
+core:NIOSH_Final_01 a core:FinalScore ;
+    core:hasStandard core:NIOSH ;
+    core:finalScoreValue 1 ;
+    core:riskLevel "Elevated lifting risk" ;
+    core:recommendationText "1.0 < LI <= 1.5. Reduce load, horizontal reach, vertical travel, twisting, or lifting frequency." .
+
+core:NIOSH_Final_02 a core:FinalScore ;
+    core:hasStandard core:NIOSH ;
+    core:finalScoreValue 2 ;
+    core:riskLevel "High lifting risk" ;
+    core:recommendationText "LI > 1.5. Redesign the lift; use mechanical assistance, team handling, or change material layout." .
