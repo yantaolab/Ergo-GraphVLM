@@ -2,6 +2,9 @@
 
 A Gradio web app for assessing construction postures from a worksite image. YOLOv8 Pose estimates body keypoints, the rule evaluator calculates baseline scores and retrieves ErgoKG evidence, and Qwen3-VL generates a four-section assessment report. The dashboard also reports language entropy and evidence gaps.
 
+# Visualization interface
+<img width="2150" height="1858" alt="屏幕截图 2026-12-13 151211" src="https://github.com/user-attachments/assets/39caa89f-efa7-411c-a0c0-a1002e9c632c" />
+
 ## Requirements
 
 - Python 3.10 on Linux
@@ -53,13 +56,8 @@ ssh -N -L 17870:127.0.0.1:7870 YOUR_USER@YOUR_SERVER
 ```
 
 With this tunnel, open `http://127.0.0.1:17870/` on your local machine. The app creates `ours/` for uploads and local assessment JSON files.
+<img width="2150" height="1858" alt="屏幕截图 2026-12-13 151211" src="https://github.com/user-attachments/assets/bcaa0fdf-599b-4520-a64a-5ea28a8c6e57" />
 
-## What the app computes
-
-- The baseline evaluator uses COCO 17 keypoints. It measures projected trunk tilt from vertical, upper-arm deviation relative to the trunk, and elbow flexion from the straight-arm position. A 120° shoulder–elbow–wrist interior angle becomes 60° of elbow flexion. REBA, RULA, and the model input use the same converted angles.
-- These are image-plane estimates. Camera roll, viewing angle, and occlusion affect the measurements. The evaluator uses the legacy scoring tables and load modifiers. The wrist angle is assumed neutral, and axial twist and side bending remain unverified.
-- The rule evaluator fills the baseline scores and input JSON before generation. All four report sections update together after generation. Section entropy values remain available in the saved assessment JSON.
-- The default mode samples two reports and averages entity entropy across the four sections. Fast mode generates a single report and averages full-vocabulary predictive entropy over the JSON content tokens. Missing scoring data is listed in the overall summary and raises the uncertainty level to **High**.
 
 ## Repository contents
 
